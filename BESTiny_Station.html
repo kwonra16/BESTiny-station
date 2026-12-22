@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BESTiny Station</title>
+<meta name="claude:search" content="Situs fanbase tidak resmi untuk girl group K-pop BESTie, dalam bahasa Indonesia. Berisi profil member, diskografi, video, jadwal dengan hitung mundur, proyek fans, dan tautan resmi. Tampilannya pop retro berwarna ungu tua, pink, dan kuning.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* satu dunia warna: panggung pop retro; hero, lalu seksi bergantian */
+:root{color-scheme:dark;--bg:#1d0b2e;--panel:#2e1547;--ink:#fff4fb;--mut:#cdb4dd;--pink:#ff4fa3;--lemon:#ffe14d;--mint:#6ff0d0;--disp:'Montserrat','Pretendard Variable',Pretendard,'Noto Sans KR',system-ui,sans-serif;--body:'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{word-break:keep-all;overflow-wrap:break-word;margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,6vw,3.2rem);color:var(--lemon);margin-bottom:20px}
+section{max-width:1040px;margin:auto;padding:56px 18px 8px}
+a{color:var(--mint)}button{font:800 .9rem var(--body);cursor:pointer}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--panel);border-radius:20px;padding:18px}
+.btn{display:inline-block;background:var(--lemon);color:#1d0b2e;border:0;border-radius:99px;padding:10px 18px;font-weight:800;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--pink)}
+.mut{color:var(--mut);font-size:.88rem}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:#1d0b2eee;display:flex;gap:18px;overflow-x:auto;padding:14px 18px;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.9rem}.lang{display:flex;gap:4px}.lang button{background:none;color:var(--ink);border:1px solid var(--pink);border-radius:99px;padding:3px 10px;font-size:.78rem}.lang button[aria-pressed=true]{background:var(--pink);color:#1d0b2e}
+nav b{font-family:var(--disp);font-weight:800;letter-spacing:-.01em;color:var(--pink)}
+.hero{text-align:center;padding:52px 18px 44px;background:radial-gradient(circle at 50% 0,#7b1f7a,transparent 70%)}
+.hero h1{font-size:clamp(3.4rem,17vw,9.5rem);font-weight:900;letter-spacing:-.04em;color:var(--pink);text-shadow:4px 4px 0 var(--lemon),8px 8px 0 #7b2cbf}
+.hero p{max-width:560px;margin:20px auto}
+.count{display:inline-block;margin:10px auto 22px;background:var(--panel);border-radius:24px;padding:16px 26px;border:2px dashed var(--mint)}
+.count strong{display:block;font:800 clamp(1.6rem,7vw,2.8rem) var(--disp);color:var(--mint);font-variant-numeric:tabular-nums}
+.tape{letter-spacing:.04em;background:var(--lemon);color:#1d0b2e;font:800 1.15rem var(--disp);overflow:hidden;white-space:nowrap;padding:8px 0;transform:rotate(-1.2deg)}
+.tape span{display:inline-block;animation:run 28s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
+</style>
+<nav aria-label="Menu"><b>BESTiny Station</b><span class="lang"><button data-l="ko">한국어</button><button data-l="id">Indonesia</button><button data-l="en">English</button></span><a href="#berita">Berita</a><a href="#member">Member</a><a href="#musik">Musik</a><a href="#video">Video</a><a href="#jadwal">Jadwal</a><a href="#fans">Fans</a><a href="#galeri">Galeri</a><a href="#link">Link</a></nav>
+<style>
+.intro{padding-top:24px}
+.screen{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:5px solid #fff;display:grid;place-content:center;text-align:center;padding:12px;color:#1d0b2e;background:#ff4fa3;transition:background .5s}
+.screen strong{display:block;font:800 clamp(2.4rem,11vw,7rem)/1.1 var(--disp);animation:pop .6s}
+.screen span{font-weight:800;font-size:clamp(.8rem,2.6vw,1.2rem)}
+@keyframes pop{from{transform:scale(.6) rotate(-6deg)}}
+.ctrl{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+</style>
+<section class="intro" id="intro">
+<div class="screen" id="screen"><div id="slide"></div></div>
+<div class="ctrl"><button class="btn" id="play">Putar</button><span class="mut">Ruang video perkenalan. Sementara diisi animasi, belum video asli.</span></div>
+</section>
+
+<header class="hero">
+<h1>BESTie</h1>
+<p>Hyeyeon, U.Ji, Dahye, dan Haeryung kembali berempat. Ini rumah BESTiny Indonesia untuk mengikuti comeback mereka. <span class="mut">Fansite tidak resmi.</span></p>
+<div class="count">Menuju fanmeeting LOVE OPTIONS di Macau<strong id="cd">27 Des 2026</strong><span class="mut">27 Desember, 16.00 WIB</span></div><br>
+<a class="btn" href="https://www.youtube.com/watch?v=NPqtL1dtrlA" target="_blank" rel="noopener">Tonton MV Love Options</a> <a class="btn alt" href="#member">Pilih bias</a>
+</header>
+<div class="tape" aria-hidden="true"><span>연애의 조건 ★ LOVE OPTIONS ★ BESTiny ★ 두근두근 ★ HOT BABY ★ EXCUSE ME ★ 연애의 조건 ★ LOVE OPTIONS ★ BESTiny ★ 두근두근 ★ HOT BABY ★ EXCUSE ME ★ </span></div>
+
+<section id="berita"><h2>Berita</h2><div class="grid">
+<article class="card"><b class="mut">21 Des 2026</b><h3>Thank U Very Much ikut naik lagi</h3><p>Lagu 2014 ini ramai dipakai di konten video pendek. <a href="https://www.starnewskorea.com/music/2026/12/21/2026122108544311933" target="_blank" rel="noopener">Sumber</a></p></article>
+<article class="card"><b class="mut">18 Des 2026</b><h3>Piala acara musik pertama!</h3><p>Love Options juara 1 Music Bank, lebih dari 4.900 hari setelah debut. <a href="https://www.starnewskorea.com/music/2026/12/18/2026121821231694906" target="_blank" rel="noopener">Sumber</a></p></article>
+<article class="card"><b class="mut">17 Okt 2026</b><h3>Reuni berempat</h3><p>Diumumkan tepat 13 tahun setelah Love Options rilis. <a href="https://m.imbc.com/enews/view/521567" target="_blank" rel="noopener">Sumber</a></p></article>
+</div></section>
+
+<style>
+.picks{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.picks button{border:2px solid var(--pink);background:none;color:var(--ink);border-radius:99px;padding:10px 20px}
+.picks button[aria-pressed=true]{background:var(--pink);color:#1d0b2e}
+.prof{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:22px}
+.pc{aspect-ratio:3/4;border-radius:18px;display:grid;place-content:center;text-align:center;color:#1d0b2e;font:800 4.5rem var(--disp);border:6px solid #fff}
+.pc small{font:800 .8rem var(--body)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:14px 0}dt{color:var(--mut)}dd{margin:0;font-weight:600}
+@media(max-width:600px){.prof{grid-template-columns:1fr}.pc{max-width:220px;width:100%;margin:auto}}
+</style>
+<section id="member"><h2>Member</h2>
+<div class="picks" id="picks"></div>
+<div class="card prof" aria-live="polite"><div class="pc" id="pc"></div><div id="info"></div></div>
+<p class="mut">Data profil dari <a href="https://kprofiles.com/bestie-members-profile/" target="_blank" rel="noopener">KProfiles</a> (situs buatan fans). Cek ulang sebelum dipakai untuk proyek.</p></section>
+
+<style>
+details{background:var(--panel);border-radius:18px;padding:16px 18px}summary{cursor:pointer;font:800 1.35rem var(--disp);color:var(--pink)}
+.links a{margin-right:12px;font-weight:600}
+</style>
+<section id="musik"><h2>Diskografi</h2><div class="grid" style="align-items:start">
+<details open><summary>Hot Baby</summary><p class="mut">Mini album, 28 Juli 2014</p><ol><li>Hot Baby</li><li>Like a Star</li><li>Roller Girl</li><li>I'm So Into You</li><li>Thank U Very Much</li><li>Love Options</li><li>Pitapat (Remix)</li></ol><p class="links"><a href="https://open.spotify.com/search/BESTie%20Hot%20Baby" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/search?term=BESTie%20Hot%20Baby" target="_blank" rel="noopener">Apple Music</a></p></details>
+<details open><summary>Love Emotion</summary><p class="mut">Mini album, 8 Mei 2015</p><ol><li>Excuse Me</li><li>Hush Baby</li><li>Single Bed</li><li>I'm So Fine (feat. Almeng)</li><li>On Such a Day</li><li>Excuse Me (Inst.)</li></ol><p class="links"><a href="https://open.spotify.com/search/BESTie%20Love%20Emotion" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/search?term=BESTie%20Love%20Emotion" target="_blank" rel="noopener">Apple Music</a></p></details>
+<details open><summary>Single &amp; repackage</summary><ul><li>Pitapat (11 Juli 2013)</li><li>Love Options (Okt 2013)</li><li>Zzang Christmas (Des 2013)</li><li>Thank U Very Much (28 Feb 2014)</li><li>Like a Star (Juli 2014)</li><li>I Need You, repackage (29 Agu 2014)</li></ul></details>
+</div></section>
+
+<style>.vid{display:block;text-decoration:none;color:#1d0b2e;border-radius:20px;padding:22px;min-height:150px;font-weight:600;transition:transform .2s}.vid:hover{transform:rotate(-2deg) scale(1.03)}.vid b{display:block;font:800 1.6rem var(--disp)}</style>
+<section id="video"><h2>Video</h2><div class="grid">
+<a class="vid" style="background:var(--pink)" href="https://www.youtube.com/watch?v=NPqtL1dtrlA" target="_blank" rel="noopener"><b>▶ Love Options</b>Music video</a>
+<a class="vid" style="background:var(--lemon)" href="https://www.youtube.com/watch?v=BS3BYJYhEk4" target="_blank" rel="noopener"><b>▶ Thank U Very Much</b>Music video</a>
+<a class="vid" style="background:var(--mint)" href="https://www.youtube.com/results?search_query=BESTie+Hot+Baby+MV" target="_blank" rel="noopener"><b>▶ Hot Baby</b>Cari MV di YouTube</a>
+<a class="vid" style="background:#c9a6ff" href="https://www.youtube.com/results?search_query=BESTie+Excuse+Me+MV" target="_blank" rel="noopener"><b>▶ Excuse Me</b>Cari MV di YouTube</a>
+<a class="vid" style="background:#ffb38a" href="https://www.youtube.com/results?search_query=BESTie+dance+practice" target="_blank" rel="noopener"><b>▶ Dance practice</b>Cari di YouTube</a>
+<a class="vid" style="background:#9fd8ff" href="https://www.youtube.com/@bestiestory6537" target="_blank" rel="noopener"><b>▶ BESTieStory</b>Kanal grup, termasuk behind the scene</a>
+</div></section>
+
+<style>.tl{list-style:none;padding:0;margin:0;display:grid;gap:10px}.tl li{display:flex;gap:16px;background:var(--panel);border-radius:14px;padding:14px 18px;border-left:8px solid var(--pink)}.tl li.past{opacity:.7;border-color:var(--mut)}.tl time{flex:0 0 92px;font-weight:800}</style>
+<section id="jadwal"><h2>Jadwal</h2><ul class="tl">
+<li data-d="2026-10-31"><time>31 Okt</time><div>Tampil di Show! Music Core (MBC)</div></li>
+<li data-d="2026-12-02"><time>2 Des</time><div>Variety show You Quiz on the Block (tvN)</div></li>
+<li data-d="2026-12-18"><time>18 Des</time><div>KBS Gayo Festival, sekaligus kemenangan Music Bank</div></li>
+<li data-d="2026-12-27"><time>27 Des</time><div>Fanmeeting LOVE OPTIONS, Grand Lisboa Palace, Macau, 17.00 waktu setempat. Tiket MOP 780–1.480; cek ketersediaan lewat <a href="https://www.instagram.com/bestie_ofcl/" target="_blank" rel="noopener">Instagram grup</a></div></li>
+<li data-d="2027-01-31"><time>Jan 2027</time><div>Knowing Bros (JTBC), tanggal tayang belum diumumkan</div></li>
+</ul></section>
+
+<section id="fans"><h2>Ruang BESTiny</h2>
+<p>Nama fandom <b>BESTiny</b> berasal dari gabungan BESTie dan <i>destiny</i>.</p>
+<div class="grid">
+<div class="card"><h3>Ulang tahun terdekat</h3><p id="bday">U.Ji, 2 Januari</p><p class="mut">Siapkan ucapan dan tagar bareng.</p></div>
+<div class="card"><h3>Nonton bareng</h3><p>Knowing Bros episode BESTie, Januari 2027.</p><p class="mut">Contoh rencana. Isi tempat dan jam setelah jadwal tayang keluar.</p></div>
+<div class="card"><h3>Proyek &amp; donasi</h3><p>Belum ada penggalangan dana.</p><p class="mut">Jika dibuka, cantumkan target, penanggung jawab, dan laporan pengeluaran.</p></div>
+<div class="card"><h3>Membership &amp; merch</h3><p>Belum kami temukan info keanggotaan atau toko merch resmi.</p><p class="mut">Waspadai penjual yang mengaku resmi.</p></div>
+</div></section>
+
+<style>.gal{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.gal div{background:#fff;color:#1d0b2e;padding:10px 10px 34px;border-radius:6px;font-weight:800;text-align:center}.gal div:nth-child(odd){transform:rotate(-3deg)}.gal div:nth-child(even){transform:rotate(3deg)}.gal i{display:block;aspect-ratio:3/4;background:repeating-linear-gradient(45deg,#ffd0e6 0 12px,#fff0a8 12px 24px);margin-bottom:8px}</style>
+<section id="galeri"><h2>Galeri kenangan</h2><div class="gal"><div><i></i>Nobar pertama</div><div><i></i>Gathering</div><div><i></i>Proyek ultah</div><div><i></i>Foto bersama</div></div>
+<p class="mut">Bingkai ini menunggu foto milik komunitas. Minta izin orang yang ada di foto sebelum diunggah. Foto konsep resmi ada di <a href="https://www.instagram.com/bestie_ofcl/" target="_blank" rel="noopener">@bestie_ofcl</a></p></section>
+
+<section id="link"><h2>Link resmi &amp; kontak</h2>
+<p><a class="btn" href="https://www.instagram.com/bestie_ofcl/" target="_blank" rel="noopener">Instagram grup</a> <a class="btn alt" href="https://www.youtube.com/@bestiestory6537" target="_blank" rel="noopener">YouTube grup</a></p>
+<p class="mut">Untuk kerja sama bisnis, tanyakan kontak resmi lewat akun grup. Situs ini dibuat fans dan tidak berafiliasi dengan BESTie maupun manajemennya.</p></section>
+<footer class="mut" style="text-align:center;padding:48px 18px 28px">BESTiny Station · diperbarui 22 Desember 2026</footer>
+
+<script>
+const M=[
+{n:'Hyeyeon',k:'혜연',r:'Kang Hye-yeon',b:[12,8],y:1990,p:'Leader, lead vocal, lead rap',m:'ENFP-A',h:165,ig:'yoni2_',c:'#ff4fa3'},
+{n:'U.Ji',k:'유지',r:'Jung Yu-ji',b:[1,2],y:1991,p:'Main vocal, lead dancer',m:'Belum diketahui',h:168,ig:'__yudidi_',c:'#ffe14d'},
+{n:'Dahye',k:'다혜',r:'Song Da-hye',b:[6,12],y:1993,p:'Main rap, main dancer, sub vocal',m:'ISFJ',h:168,ig:'dahye0612',c:'#6ff0d0'},
+{n:'Haeryung',k:'해령',r:'Na Hae-ryung',b:[11,11],y:1994,p:'Lead dancer, sub vocal, visual, maknae',m:'Belum diketahui',h:168,ig:'haeryung_na_',c:'#c9a6ff'}];
+const $=i=>document.getElementById(i);
+let L='ko',cur=0;
+const tr=(i,k,e)=>L==='id'?i:L==='ko'?k:e;
+const date=(mo,d,y)=>new Intl.DateTimeFormat({ko:'ko-KR',id:'id-ID',en:'en-GB'}[L],y?{day:'numeric',month:'long',year:'numeric'}:{day:'numeric',month:'long'}).format(new Date(y||2000,mo-1,d));
+const P={ko:['리더, 리드보컬, 리드래퍼','메인보컬, 리드댄서','메인래퍼, 메인댄서, 서브보컬','리드댄서, 서브보컬, 비주얼, 막내'],en:['Leader, lead vocal, lead rap','Main vocal, lead dancer','Main rap, main dancer, sub vocal','Lead dancer, sub vocal, visual, youngest']};
+const pos=i=>L==='id'?M[i].p:P[L][i];
+const name=x=>L==='ko'?x.k:x.n;
+function show(i){const x=M[i];cur=i;
+$('pc').style.background=x.c;$('pc').innerHTML=x.k+'<small>'+x.n+'</small>';
+$('info').innerHTML=`<h3 style="font-size:2rem">${name(x)}</h3><dl><dt>${tr('Nama asli','본명','Real name')}</dt><dd>${x.r}</dd><dt>${tr('Lahir','생년월일','Born')}</dt><dd>${date(x.b[0],x.b[1],x.y)}</dd><dt>${tr('Posisi','포지션','Position')}</dt><dd>${pos(i)}</dd><dt>MBTI</dt><dd>${x.m==='Belum diketahui'?tr(x.m,'미확인','Unknown'):x.m}</dd><dt>${tr('Tinggi','키','Height')}</dt><dd>${x.h} cm</dd></dl><a href="https://www.instagram.com/${x.ig}/" target="_blank" rel="noopener">Instagram @${x.ig}</a>`;
+[...$('picks').children].forEach((e,j)=>e.setAttribute('aria-pressed',j===i));
+try{localStorage.setItem('bias',i)}catch(e){}}
+M.forEach((x,i)=>{const b=document.createElement('button');b.textContent=x.k;b.onclick=()=>show(i);$('picks').append(b)});
+let s=0;try{s=+localStorage.getItem('bias')||0}catch(e){}show(M[s]?s:0);
+function tick(){const d=new Date('2026-12-27T17:00:00+08:00')-Date.now();
+if(d<=0){$('cd').textContent=tr('Sudah dimulai','시작했어요','Started');return}
+const f=Math.floor,a=f(d/864e5),h=f(d/36e5)%24,m=f(d/6e4)%60,c=f(d/1e3)%60;
+$('cd').textContent=tr(`${a} hari ${h} jam ${m} mnt ${c} dtk`,`${a}일 ${h}시간 ${m}분 ${c}초`,`${a}d ${h}h ${m}m ${c}s`)}
+tick();setInterval(tick,1000);
+const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const nx=M.map(x=>{let d=new Date(today.getFullYear(),x.b[0]-1,x.b[1]);if(d<today)d.setFullYear(d.getFullYear()+1);return{x,d}}).sort((a,b)=>a.d-b.d)[0];
+const left=Math.round((nx.d-today)/864e5);
+function bday(){const w=date(nx.x.b[0],nx.x.b[1]);$('bday').textContent=`${name(nx.x)}, ${w} (${left?tr(left+' hari lagi',left+'일 남음','in '+left+' days'):tr('hari ini!','오늘!','today!')})`}
+document.querySelectorAll('.tl li').forEach(l=>{if(new Date(l.dataset.d+'T23:59:59')<now)l.classList.add('past')});
+const S=()=>[{k:'BESTie',t:tr('Kenalan sama membernya','멤버를 소개합니다','Meet the members'),c:'#ff4fa3'},...M.map((x,i)=>({k:name(x),t:(L==='ko'?x.n:x.k)+' · '+pos(i),c:x.c}))];
+let si=0,timer=null;
+function slide(){const x=S()[si];$('screen').style.background=x.c;$('slide').innerHTML=`<strong>${x.k}</strong><span>${x.t}</span>`}
+function label(){$('play').textContent=timer?tr('Jeda','일시정지','Pause'):tr('Putar','재생','Play')}
+function play(on){clearInterval(timer);timer=on?setInterval(()=>{si=(si+1)%5;slide()},2500):null;label()}
+$('play').onclick=()=>play(!timer);
+const D={"Berita": ["소식", "News"], "Member": ["멤버", "Members"], "Musik": ["음악", "Music"], "Video": ["영상", "Videos"], "Jadwal": ["일정", "Schedule"], "Fans": ["팬 공간", "Fans"], "Galeri": ["갤러리", "Gallery"], "Link": ["링크", "Links"], "Putar": ["재생", "Play"], "Ruang video perkenalan. Sementara diisi animasi, belum video asli.": ["멤버 소개 영상 공간입니다. 지금은 실제 영상이 아닌 애니메이션이에요.", "Space for the member intro video. For now it's an animation, not a real video."], "Hyeyeon, U.Ji, Dahye, dan Haeryung kembali berempat. Ini rumah BESTiny Indonesia untuk mengikuti comeback mereka.": ["혜연, 유지, 다혜, 해령이 다시 넷으로 뭉쳤어요. 컴백을 함께 따라가는 인도네시아 BESTiny의 공간입니다.", "Hyeyeon, U.Ji, Dahye and Haeryung are four again. This is the Indonesian BESTiny home for following their comeback."], "Fansite tidak resmi.": ["비공식 팬사이트입니다.", "Unofficial fansite."], "Menuju fanmeeting LOVE OPTIONS di Macau": ["마카오 LOVE OPTIONS 팬미팅까지", "Countdown to the LOVE OPTIONS fanmeeting in Macau"], "27 Desember, 16.00 WIB": ["12월 27일 오후 6시 (KST)", "27 December, 4:00 PM WIB"], "Tonton MV Love Options": ["'연애의 조건' MV 보기", "Watch the Love Options MV"], "Pilih bias": ["최애 고르기", "Pick your bias"], "21 Des 2026": ["2026년 12월 21일", "21 Dec 2026"], "18 Des 2026": ["2026년 12월 18일", "18 Dec 2026"], "17 Okt 2026": ["2026년 10월 17일", "17 Oct 2026"], "Thank U Very Much ikut naik lagi": ["'Thank U Very Much'도 역주행", "Thank U Very Much is climbing too"], "Lagu 2014 ini ramai dipakai di konten video pendek.": ["2014년 곡이 숏폼 콘텐츠에서 인기를 끌고 있어요.", "The 2014 song is now popular in short videos."], "Sumber": ["출처", "Source"], "Piala acara musik pertama!": ["첫 음악방송 1위!", "First music show win!"], "Love Options juara 1 Music Bank, lebih dari 4.900 hari setelah debut.": ["데뷔 4900여 일 만에 '연애의 조건'으로 뮤직뱅크 1위를 차지했어요.", "Love Options topped Music Bank, more than 4,900 days after debut."], "Reuni berempat": ["4인 완전체 재결합", "Reunited as four"], "Diumumkan tepat 13 tahun setelah Love Options rilis.": ["'연애의 조건' 발매 13주년에 맞춰 발표했어요.", "Announced exactly 13 years after Love Options came out."], "Data profil dari": ["프로필 출처:", "Profile data from"], "(situs buatan fans). Cek ulang sebelum dipakai untuk proyek.": ["(팬이 만든 사이트). 프로젝트에 사용하기 전에 다시 확인하세요.", "(a fan-made site). Double-check before using it for projects."], "Diskografi": ["디스코그래피", "Discography"], "Mini album, 28 Juli 2014": ["미니 앨범, 2014년 7월 28일", "Mini album, 28 July 2014"], "Mini album, 8 Mei 2015": ["미니 앨범, 2015년 5월 8일", "Mini album, 8 May 2015"], "Single & repackage": ["싱글 및 리패키지", "Singles & repackage"], "Pitapat (11 Juli 2013)": ["두근두근 (2013년 7월 11일)", "Pitapat (11 July 2013)"], "Love Options (Okt 2013)": ["연애의 조건 (2013년 10월)", "Love Options (Oct 2013)"], "Zzang Christmas (Des 2013)": ["짱 크리스마스 (2013년 12월)", "Zzang Christmas (Dec 2013)"], "Thank U Very Much (28 Feb 2014)": ["Thank U Very Much (2014년 2월 28일)", "Thank U Very Much (28 Feb 2014)"], "Like a Star (Juli 2014)": ["별처럼 (2014년 7월)", "Like a Star (July 2014)"], "I Need You, repackage (29 Agu 2014)": ["니가 필요해, 리패키지 (2014년 8월 29일)", "I Need You, repackage (29 Aug 2014)"], "Music video": ["뮤직비디오", "Music video"], "Cari MV di YouTube": ["유튜브에서 MV 찾기", "Find the MV on YouTube"], "Cari di YouTube": ["유튜브에서 찾기", "Search on YouTube"], "▶ Dance practice": ["▶ 안무 연습", "▶ Dance practice"], "Kanal grup, termasuk behind the scene": ["그룹 채널, 비하인드 영상 포함", "Group channel, including behind the scenes"], "31 Okt": ["10월 31일", "31 Oct"], "2 Des": ["12월 2일", "2 Dec"], "18 Des": ["12월 18일", "18 Dec"], "27 Des": ["12월 27일", "27 Dec"], "Jan 2027": ["2027년 1월", "Jan 2027"], "Tampil di Show! Music Core (MBC)": ["MBC '쇼! 음악중심' 출연", "Performed on Show! Music Core (MBC)"], "Variety show You Quiz on the Block (tvN)": ["tvN '유 퀴즈 온 더 블럭' 출연", "Variety show You Quiz on the Block (tvN)"], "KBS Gayo Festival, sekaligus kemenangan Music Bank": ["KBS 가요대축제, 그리고 뮤직뱅크 1위", "KBS Gayo Festival, plus the Music Bank win"], "Fanmeeting LOVE OPTIONS, Grand Lisboa Palace, Macau, 17.00 waktu setempat. Tiket MOP 780–1.480; cek ketersediaan lewat": ["LOVE OPTIONS 팬미팅, 마카오 그랜드 리스보아 팰리스, 현지 시간 오후 5시. 티켓 MOP 780~1,480. 예매 확인:", "LOVE OPTIONS fanmeeting, Grand Lisboa Palace, Macau, 5:00 PM local time. Tickets MOP 780–1,480; check availability on"], "Instagram grup": ["그룹 인스타그램", "Group Instagram"], "Knowing Bros (JTBC), tanggal tayang belum diumumkan": ["JTBC '아는 형님', 방송 날짜 미정", "Knowing Bros (JTBC), air date not announced"], "Ruang BESTiny": ["BESTiny 공간", "BESTiny corner"], "Nama fandom": ["팬덤명", "The fandom name"], "berasal dari gabungan BESTie dan": ["은(는) BESTie와", "combines BESTie and"], ".": ["를 합친 말이에요.", "."], "Ulang tahun terdekat": ["다가오는 생일", "Next birthday"], "Siapkan ucapan dan tagar bareng.": ["축하 메시지와 해시태그를 함께 준비해요.", "Let's prepare messages and hashtags together."], "Nonton bareng": ["함께 보기", "Watch party"], "Knowing Bros episode BESTie, Januari 2027.": ["2027년 1월, '아는 형님' 베스티 편.", "BESTie's Knowing Bros episode, January 2027."], "Contoh rencana. Isi tempat dan jam setelah jadwal tayang keluar.": ["예시 계획입니다. 방송 일정이 나오면 장소와 시간을 정해요.", "Sample plan. Place and time come once the air date is out."], "Proyek & donasi": ["프로젝트 및 후원", "Projects & donations"], "Belum ada penggalangan dana.": ["현재 모금은 없습니다.", "There is no fundraiser yet."], "Jika dibuka, cantumkan target, penanggung jawab, dan laporan pengeluaran.": ["모금을 열면 목표액, 담당자, 지출 내역을 공개해야 해요.", "If one opens, it should list the target, organiser and spending report."], "Membership & merch": ["멤버십 및 굿즈", "Membership & merch"], "Belum kami temukan info keanggotaan atau toko merch resmi.": ["공식 멤버십이나 굿즈샵 정보는 아직 찾지 못했어요.", "We haven't found official membership or merch store info yet."], "Waspadai penjual yang mengaku resmi.": ["공식을 사칭하는 판매자를 주의하세요.", "Beware of sellers claiming to be official."], "Galeri kenangan": ["추억 갤러리", "Memory gallery"], "Nobar pertama": ["첫 단체 관람", "First watch party"], "Gathering": ["팬 모임", "Gathering"], "Proyek ultah": ["생일 프로젝트", "Birthday project"], "Foto bersama": ["단체 사진", "Group photo"], "Bingkai ini menunggu foto milik komunitas. Minta izin orang yang ada di foto sebelum diunggah. Foto konsep resmi ada di": ["커뮤니티 사진을 기다리는 액자예요. 올리기 전에 사진 속 분들의 허락을 받으세요. 공식 콘셉트 사진:", "These frames are waiting for community photos. Ask the people pictured before uploading. Official concept photos are at"], "Link resmi & kontak": ["공식 링크 및 문의", "Official links & contact"], "YouTube grup": ["그룹 유튜브", "Group YouTube"], "Untuk kerja sama bisnis, tanyakan kontak resmi lewat akun grup. Situs ini dibuat fans dan tidak berafiliasi dengan BESTie maupun manajemennya.": ["비즈니스 문의는 그룹 계정을 통해 공식 연락처를 확인하세요. 이 사이트는 팬이 만들었으며 BESTie 및 관계사와 무관합니다.", "For business, ask for the official contact through the group accounts. This fan-made site isn't affiliated with BESTie or their management."], "BESTiny Station · diperbarui 22 Desember 2026": ["BESTiny Station · 2026년 12월 22일 업데이트", "BESTiny Station · updated 22 December 2026"]};
+const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(w.nextNode()){const n=w.currentNode,k=n.data.trim().replace(/\s+/g,' ');if(D[k]&&!n.parentElement.closest('script,style,.lang,#play'))nodes.push([n,n.data,k])}
+function setLang(l){L=l;document.documentElement.lang=l;
+nodes.forEach(([n,o,k])=>n.data=l==='id'?o:o.replace(o.trim(),()=>D[k][l==='ko'?0:1]));
+document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+show(cur);tick();bday();slide();label();
+try{localStorage.setItem('lang',l)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let sl='ko';try{sl=localStorage.getItem('lang')||'ko'}catch(e){}
+setLang(['ko','id','en'].includes(sl)?sl:'ko');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)play(true);
+</script>
+</body>
+</html>
