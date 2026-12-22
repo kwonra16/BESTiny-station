@@ -73,6 +73,7 @@ nav b{font-family:var(--disp);font-weight:800;letter-spacing:-.01em;color:var(--
 .picks button[aria-pressed=true]{background:var(--pink);color:#1d0b2e}
 .prof{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:22px}
 .pc{aspect-ratio:3/4;border-radius:18px;display:grid;place-content:center;text-align:center;color:#1d0b2e;font:800 4.5rem var(--disp);border:6px solid #fff}
+.pc{position:relative;overflow:hidden}.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.pc.has span{display:none}
 .pc small{font:800 .8rem var(--body)}
 dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:14px 0}dt{color:var(--mut)}dd{margin:0;font-weight:600}
 @media(max-width:600px){.prof{grid-template-columns:1fr}.pc{max-width:220px;width:100%;margin:auto}}
@@ -131,10 +132,10 @@ details{background:var(--panel);border-radius:18px;padding:16px 18px}summary{cur
 
 <script>
 const M=[
-{n:'Hyeyeon',k:'혜연',r:'Kang Hye-yeon',b:[12,8],y:1990,p:'Leader, lead vocal, lead rap',m:'ENFP-A',h:165,ig:'yoni2_',c:'#ff4fa3'},
-{n:'U.Ji',k:'유지',r:'Jung Yu-ji',b:[1,2],y:1991,p:'Main vocal, lead dancer',m:'Belum diketahui',h:168,ig:'__yudidi_',c:'#ffe14d'},
-{n:'Dahye',k:'다혜',r:'Song Da-hye',b:[6,12],y:1993,p:'Main rap, main dancer, sub vocal',m:'ISFJ',h:168,ig:'dahye0612',c:'#6ff0d0'},
-{n:'Haeryung',k:'해령',r:'Na Hae-ryung',b:[11,11],y:1994,p:'Lead dancer, sub vocal, visual, maknae',m:'Belum diketahui',h:168,ig:'haeryung_na_',c:'#c9a6ff'}];
+{n:'Hyeyeon',img:'foto/HYEYEON.jpg',k:'혜연',r:'Kang Hye-yeon',b:[12,8],y:1990,p:'Leader, lead vocal, lead rap',m:'ENFP-A',h:165,ig:'yoni2_',c:'#ff4fa3'},
+{n:'U.Ji',img:'foto/UJI.jpg',k:'유지',r:'Jung Yu-ji',b:[1,2],y:1991,p:'Main vocal, lead dancer',m:'Belum diketahui',h:168,ig:'__yudidi_',c:'#ffe14d'},
+{n:'Dahye',img:'foto/DAHYE.jpg',k:'다혜',r:'Song Da-hye',b:[6,12],y:1993,p:'Main rap, main dancer, sub vocal',m:'ISFJ',h:168,ig:'dahye0612',c:'#6ff0d0'},
+{n:'Haeryung',img:'foto/HAERYUNG.jpg',k:'해령',r:'Na Hae-ryung',b:[11,11],y:1994,p:'Lead dancer, sub vocal, visual, maknae',m:'Belum diketahui',h:168,ig:'haeryung_na_',c:'#c9a6ff'}];
 const $=i=>document.getElementById(i);
 let L='ko',cur=0;
 const tr=(i,k,e)=>L==='id'?i:L==='ko'?k:e;
@@ -143,7 +144,7 @@ const P={ko:['리더, 리드보컬, 리드래퍼','메인보컬, 리드댄서','
 const pos=i=>L==='id'?M[i].p:P[L][i];
 const name=x=>L==='ko'?x.k:x.n;
 function show(i){const x=M[i];cur=i;
-$('pc').style.background=x.c;$('pc').innerHTML=x.k+'<small>'+x.n+'</small>';
+$('pc').className='pc';$('pc').style.background=x.c;$('pc').innerHTML=`<img src="${x.img}" alt="${x.n}" onload="this.parentNode.classList.add('has')" onerror="this.remove()"><span>${x.k}<small>${x.n}</small></span>`;
 $('info').innerHTML=`<h3 style="font-size:2rem">${name(x)}</h3><dl><dt>${tr('Nama asli','본명','Real name')}</dt><dd>${x.r}</dd><dt>${tr('Lahir','생년월일','Born')}</dt><dd>${date(x.b[0],x.b[1],x.y)}</dd><dt>${tr('Posisi','포지션','Position')}</dt><dd>${pos(i)}</dd><dt>MBTI</dt><dd>${x.m==='Belum diketahui'?tr(x.m,'미확인','Unknown'):x.m}</dd><dt>${tr('Tinggi','키','Height')}</dt><dd>${x.h} cm</dd></dl><a href="https://www.instagram.com/${x.ig}/" target="_blank" rel="noopener">Instagram @${x.ig}</a>`;
 [...$('picks').children].forEach((e,j)=>e.setAttribute('aria-pressed',j===i));
 try{localStorage.setItem('bias',i)}catch(e){}}
