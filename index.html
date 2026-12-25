@@ -49,8 +49,11 @@ nav b{font-family:var(--disp);font-weight:800;letter-spacing:-.01em;color:var(--
 .ctrl{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
 </style>
 <section class="intro" id="intro">
-<div class="screen" id="screen"><div id="slide"></div></div>
-<div class="ctrl"><button class="btn" id="play">Putar</button><span class="mut">Ruang video perkenalan. Sementara diisi animasi, belum video asli.</span></div>
+<div class="screen" id="screen" style="padding:0;display:block">
+<video src="intro.mp4" controls playsinline preload="metadata" style="display:block;width:100%;height:100%;object-fit:contain"></video>
+<div id="slide" hidden></div>
+</div>
+<div class="ctrl" style="display:none"><button class="btn" id="play">Putar</button></div>
 </section>
 
 <header class="hero">
